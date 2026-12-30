@@ -13,9 +13,10 @@
 - 主导 **国际品牌大中华区独占授权（Licensing）与合资架构设计**：75 页中英文 License Agreement 谈判落地，设计含虚拟股激励池的对等合资治理结构与 VC 风格股东保护条款（优先清算权、随售权、回购退出机制）；
 - 独立完成 **攀山鼠（Klättermusen）投资评估** 与投委会（IC）备忘录，并累计完成 WALSH（英国运动鞋品牌）、跳海酒馆、AI 服装供应链等多个消费项目的 Deal Sourcing、单店模型拆解与核心风险识别；
 - 主导轻奢品牌 **大中华区渠道规划（Channel Development）** 与 **店型分级盈利模型（Store P&L Model）**：年度 16 家新店拓展计划，覆盖恒隆、万象城、太古汇、比斯特奥莱等标杆项目，并拓展香港核心商业项目合作；
+- 推动 **集团内部 AI 工具落地（AI Enablement）**：临时负责全员 AI 推广项目，搭建三阶段推广框架与课程体系，建立「计划节点 vs 实际交付」的执行核对机制；
 - 英语为工作语言，具备意大利司法拍卖程序、特许经营模式（Licensing）、跨境转让定价（Transfer Pricing）实操经验。
 
-**核心关键词 (Core Keywords):** 战略投资 | 跨境并购 (Cross-border M&A) | 产业资本 (CVC) | 尽职调查 (Due Diligence) | 交易结构设计 | 估值建模 (Valuation) | Relief-from-Royalty | 品牌估值 | 投委会 (IC Memo) | 主许可协议 (MLA) | 品牌授权 (Licensing) | 合资架构 (JV Structuring) | 股东保护条款 (Liquidation Preference / Tag-along / MFN) | ODI | 转让定价 | 破产程序资产收购 | Deal Sourcing | 渠道拓展 | 联营/直营 | 奥特莱斯 (Outlets) | 店型盈利模型 | 奢侈品/轻奢 | 高端户外 | 时尚消费
+**核心关键词 (Core Keywords):** 战略投资 | 跨境并购 (Cross-border M&A) | 产业资本 (CVC) | 尽职调查 (Due Diligence) | 交易结构设计 | 估值建模 (Valuation) | Relief-from-Royalty | 品牌估值 | 投委会 (IC Memo) | 主许可协议 (MLA) | 品牌授权 (Licensing) | 合资架构 (JV Structuring) | 股东保护条款 (Liquidation Preference / Tag-along / MFN) | ODI | 转让定价 | 破产程序资产收购 | Deal Sourcing | 渠道拓展 | 联营/直营 | 奥特莱斯 (Outlets) | 店型盈利模型 | AI 赋能 (AI Enablement) | 数字化转型 | 奢侈品/轻奢 | 高端户外 | 时尚消费
 
 ---
 
@@ -65,7 +66,12 @@
 - 主导男装品牌线上排他授权合作：敲定天猫旗舰店主体过户、抖音渠道资源协调、供应商库三方协议等 18 项合同条款共识；
 - 主导合资主体增资协议磋商，参与 **特许经营协议终止谈判** 与既有许可整合。
 
-#### 9. 产业基金与欧洲 LP 网络建设（Fundraising & LP Relations）
+#### 9. 集团内部 AI 工具推广与赋能（AI Enablement，临时项目负责人）【2026.07–09】
+- 临时接手集团内部 AI 工具推广项目，搭建「管理层先行 → 全员普及 → 案例转训」三阶段推广框架，设计五期课程体系（前三期全员通用，后两期聚焦设计与商品业务场景）；
+- 建立阶段执行核对机制，坚持「日历时间不等于实际交付」，向管理层如实同步数据权限、课程排期等风险，确保项目决策基于真实进度；
+- 完成管理层首场培训与使用案例汇总，沉淀课程回放与功能微课初稿，规划长期运营机制（固定应用小组、月度场景共创、季度集中发布）。
+
+#### 10. 产业基金与欧洲 LP 网络建设（Fundraising & LP Relations）
 - 制定欧洲金融人脉网络行动框架（GP、家族办公室、中介渠道分层策略），围绕「消费/科技/AI 共同管理基金 + 时尚产业并购机会」推进基金募资（Fundraising）材料与 LP 关系建设。
 
 ---
@@ -80,6 +86,7 @@
 - **投资：** 财务建模（Financial Modeling）、行业研究、商业尽调（Commercial DD）、交易条款谈判、品牌估值（Relief-from-Royalty / DCF）、投委会材料撰写、合资架构设计
 - **行业：** 时尚与奢侈品（Fashion & Luxury）、高端户外（Premium Outdoor）、品牌授权（Licensing）、特许经营、破产程序资产收购（意大利法院拍卖）
 - **零售：** 渠道拓展、联营/直营管理、奥特莱斯运营、店型盈利模型、商场商务谈判（恒隆、华润万象、太古、香港尖沙咀商圈等）
+- **数字化：** 企业 AI 工具落地与变革管理（AI Enablement）、AI 工作流设计、人机分工体系
 - **合规：** ODI 境外投资审批、跨境转让定价、意大利劳动法与破产法基础（与外部律师协同）
 
 ---
