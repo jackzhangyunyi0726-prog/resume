@@ -7,14 +7,15 @@
 
 ## 个人概述 (Professional Summary)
 
-约【X】年时尚消费行业经验，兼具 **跨境并购（Cross-border M&A）+ 产业投资（CVC / Corporate Investment）+ 品牌零售运营（Brand & Retail Operations）** 复合背景：
+约【X】年时尚消费行业经验，兼具 **跨境并购（Cross-border M&A）+ 产业投资（CVC / Corporate Investment）+ 品牌授权与零售运营（Licensing & Retail Operations）** 复合背景：
 
 - 深度参与 **国际品牌收购（约 8,000 万欧元总对价）** 全流程：破产程序资产竞购、交易结构设计（Two-step Transaction / IPCO 架构）、主许可协议谈判（Master License Agreement, MLA）、品牌估值（Relief-from-Royalty 法，约 1 亿欧元）、**ODI 境外投资审批**、银行融资与股权质押安排；
+- 主导 **国际品牌大中华区独占授权（Licensing）与合资架构设计**：75 页中英文 License Agreement 谈判落地，设计七三合资结构与 VC 风格股东保护条款（优先清算权、随售权、回购退出机制）；
 - 独立完成 **高端户外品牌投资尽职调查（Due Diligence）** 与投委会（IC）投资备忘录：市场测算、财务建模、回报分析（IRR 35%–50%）、交易条款设计；
 - 主导轻奢品牌 **大中华区渠道规划（Channel Development）** 与 **店型分级盈利模型（Store P&L Model）**：年度 16 家新店拓展计划，覆盖恒隆广场、万象城、太古汇、比斯特奥莱等标杆项目；
 - 英语为工作语言，具备意大利司法拍卖程序、特许经营模式（Licensing）、跨境转让定价（Transfer Pricing）实操经验。
 
-**核心关键词 (Core Keywords):** 战略投资 | 跨境并购 (Cross-border M&A) | 产业资本 (CVC) | 尽职调查 (Due Diligence) | 交易结构设计 | 估值建模 (Valuation) | Relief-from-Royalty | 品牌估值 | 投委会 (IC Memo) | 主许可协议 (MLA) | 特许经营 (Licensing) | ODI | 转让定价 | 破产程序资产收购 | 渠道拓展 | 联营/直营 | 奥特莱斯 (Outlets) | 店型盈利模型 | 奢侈品/轻奢 | 高端户外 | 时尚消费
+**核心关键词 (Core Keywords):** 战略投资 | 跨境并购 (Cross-border M&A) | 产业资本 (CVC) | 尽职调查 (Due Diligence) | 交易结构设计 | 估值建模 (Valuation) | Relief-from-Royalty | 品牌估值 | 投委会 (IC Memo) | 主许可协议 (MLA) | 品牌授权 (Licensing) | 合资架构 | 股东保护条款 | ODI | 转让定价 | 破产程序资产收购 | 渠道拓展 | 联营/直营 | 奥特莱斯 (Outlets) | 店型盈利模型 | 奢侈品/轻奢 | 高端户外 | 时尚消费
 
 ---
 
@@ -30,20 +31,26 @@
 - 统筹银行融资与风险安排：跟进 Ifis 银行 **贷款协议（Facility Agreement）** 与 **股权质押（Pledge）** 文件、既有债务承接谈判；识别 **跨境转让定价（Transfer Pricing）** 风险并提出董事会席位与控制权限制方案；
 - 输出董事长法院问答材料与全英文交易会议纪要，管理跨中、意、卢森堡三方律师与顾问的 **尽调（Due Diligence）待办清单**（ODI 文件清单、框架协议附件、资产负债表范围确认）。
 
-#### 2. 高端户外品牌投资（Klättermusen 攀山鼠 / NK 集团）
+#### 2. G-STAR RAW 大中华区授权与合资架构项目（品牌方：荷兰 TM25 Holding B.V.）
+- 参与 **大中华区独占授权（Licensing）交易**：覆盖中国大陆及港澳台的设计、制造、分销、零售与电商全渠道，推动 75 页中英文 **License Agreement** 谈判与执行文本落地（由福建七匹狼实业提供履约担保）；
+- **设计合资架构（JV Structuring）**：运营合作方以零对价受让合资公司 30% 股权（七三结构），董事会 3 席中乙方提名 1 席，并对经营计划、利润分配等重大事项享有事先书面同意权；
+- 引入 **VC 风格股东保护条款**：优先清算权（Liquidation Preference）、随售权（Tag-along）、优先认购权、最惠待遇（MFN）及经营僵局回购退出机制，平衡品牌运营灵活性与投资方风险；
+- 完成 **ABG vs WHP 品牌授权模式对比研究**，为集团「轻资产品牌管理 + 授权运营」战略提供决策参考。
+
+#### 3. 高端户外品牌投资（Klättermusen 攀山鼠 / NK 集团）
 - 独立完成 **投资尽职调查（Investment Due Diligence）** 与 **投委会（IC）备忘录**：中国高端户外市场 16%+ 年增速测算、品牌中国收入验证（2023 年 1.17 亿元、增速 134%）、竞品对标与渠道盘点；
 - 给出投资评级 B+（审慎乐观）：建议投资 3,000–5,000 万元人民币、持股 10%–15%、目标 **IRR 35%–50%**、期限 5–7 年，并完成交易结构建议与投后管理框架。
 
-#### 3. KARL LAGERFELD 大中华区渠道规划与零售体系（2026 年度）
+#### 4. KARL LAGERFELD 大中华区渠道规划与零售体系（2026 年度）
 - 制定年度 **渠道拓展计划（Channel Development Plan）**：新开 16 家门店（12 家正价 + 4 家 **奥特莱斯 Outlets**），覆盖上海兴业太古汇/国金 IFC、杭州恒隆、南京德基、成都时代奥莱等标杆项目，聚焦江浙沪、大湾区、成渝与华中市场；
 - 搭建 **分级店型盈利模型（Store P&L Model）**：设定 S/A/B 级店年销目标（正价 250–500 万、奥莱 400–600 万）与 20%+ 最优利润率红线，明确选址标准（客流动线、品牌氛围、面积与租约期限）；
 - 设计 **直营 / 联营（Direct / Joint-operation）双模式政策**：直营聚焦 A 类购物中心与奥莱盈利核心店，联营以区域客户倾斜政策快速填补华中、华南空白；规划 **快闪店（Pop-up）**、五星级酒店等新业态测试。
 
-#### 4. 门店网络与商业合同管理（Retail Network & Lease Management）
+#### 5. 门店网络与商业合同管理（Retail Network & Lease Management）
 - 管理全国门店网络：万象城、王府井奥莱、珠海华发商都、长春赛特、深圳万象前海等商场的 **联营/租赁合同（Lease / Concession Agreement）** 谈判、续约、补充协议与提前解约全流程；
-- 主导合资/联营主体 **增资协议** 磋商（多轮法律审核反馈），参与中国区 **特许经营协议终止谈判** 与既有许可整合方案。
+- 主导合资主体增资协议磋商（多轮法律审核反馈），参与 **特许经营协议终止谈判** 与既有许可整合方案。
 
-#### 5. 产业基金与欧洲 LP 网络建设（Fundraising & LP Relations）
+#### 6. 产业基金与欧洲 LP 网络建设（Fundraising & LP Relations）
 - 制定欧洲金融人脉网络行动框架（GP、家族办公室、中介渠道分层策略），围绕「消费/科技/AI 共同管理基金 + 时尚产业并购机会」推进 90 天破冰计划与 **基金募资（Fundraising）** 材料准备。
 
 ---
@@ -55,8 +62,8 @@
 ## 语言与技能 (Skills)
 
 - **语言：** 英语（工作语言，全英文会议与法律文件）；普通话母语
-- **投资：** 财务建模（Financial Modeling）、行业研究、商业尽调（Commercial DD）、交易条款谈判、品牌估值（Relief-from-Royalty / DCF）、投委会材料撰写
-- **行业：** 时尚与奢侈品（Fashion & Luxury）、高端户外（Premium Outdoor）、特许经营（Licensing）、破产程序资产收购（意大利法院拍卖）
+- **投资：** 财务建模（Financial Modeling）、行业研究、商业尽调（Commercial DD）、交易条款谈判、品牌估值（Relief-from-Royalty / DCF）、投委会材料撰写、合资架构设计
+- **行业：** 时尚与奢侈品（Fashion & Luxury）、高端户外（Premium Outdoor）、品牌授权（Licensing）、特许经营、破产程序资产收购（意大利法院拍卖）
 - **零售：** 渠道拓展、联营/直营管理、奥特莱斯运营、店型盈利模型、商场商务谈判（恒隆、华润万象、太古、百联系）
 - **合规：** ODI 境外投资审批、跨境转让定价、意大利劳动法与破产法基础（与外部律师协同）
 
